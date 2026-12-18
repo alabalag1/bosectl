@@ -1,3 +1,7 @@
+> **This repository has moved to [alabalag1/BoseControl](https://github.com/alabalag1/BoseControl)**
+> and is archived. Downloads, issues and new work are there. The underlying
+> library and CLI are [aaronsb/bosectl](https://github.com/aaronsb/bosectl).
+
 # bosectl + Bose Control desktop apps
 
 > **This is a fork of [aaronsb/bosectl](https://github.com/aaronsb/bosectl).**
